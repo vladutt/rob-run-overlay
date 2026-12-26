@@ -28,7 +28,9 @@ get the rest, and keeps the numbers you need in one panel.
 
 ![Collections](docs/panel.png)
 
-![Decoders](docs/decoders.png)
+| Plant timers | Decoders |
+| --- | --- |
+| ![Plant timers](docs/plants.png) | ![Decoders per building](docs/decoders.png) |
 
 ## Install
 
