@@ -1,0 +1,10 @@
+# local runtime and personal files
+/python/
+__pycache__/
+/settings.json
+/settings.tmp
+/position.json
+/last_scan.jpg
+/overlay.log
+/tests/out/
+*.lnk

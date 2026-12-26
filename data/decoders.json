@@ -1,0 +1,8 @@
+{"source": "https://robrun.city/raid and https://robrunstatus.com/guides/decoder (game version of 18 December 2026)",
+ "groups": [
+  {"name": "Fence", "rows": [["Farm Fence", null, 0], ["Mesh Fence", 2, 3], ["Metal Fence", 5, 6], ["Concrete Fence", 10, 9]]},
+  {"name": "House", "rows": [["Trailer", 5, 9], ["Small House", 15, 27], ["Mansion (not in the game yet)", 30, 42]]},
+  {"name": "Garage", "rows": [["Car Garage", 4, 6], ["Large Car Garage", 6, 12]]},
+  {"name": "Plants and lab", "rows": [["Grow Room", 5, 9], ["Chemical Laboratory", 3, 6]]},
+  {"name": "Work buildings", "rows": [["Workshop", 5, 9], ["Warehouse", 10, 15]]}
+ ]}

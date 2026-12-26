@@ -1,0 +1,745 @@
+{
+ "source": "ROB RUN Wiki, https://robrunwiki.com/en/items/ (game version 0.7.0, summarized per building); six car parts from https://robrun.info/items/",
+ "items": {
+  "alcohol_1": {
+   "buy": [
+    "cafés",
+    "Gas Station",
+    "Strip Club",
+    "Seasons and Reef Hotel",
+    "convenience stores"
+   ],
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "alcohol_10": {
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "alcohol_12": {
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "alcohol_3": {
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "alcohol_4": {
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "alcohol_6": {
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "alcohol_7": {
+   "buy": [
+    "cafés",
+    "Gas Station",
+    "Strip Club",
+    "Seasons and Reef Hotel",
+    "convenience stores"
+   ],
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "alcohol_8": {
+   "buy": [
+    "cafés",
+    "Gas Station",
+    "Strip Club",
+    "Seasons and Reef Hotel",
+    "convenience stores"
+   ],
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "alcohol_9": {
+   "buy": [
+    "cafés",
+    "Gas Station",
+    "Strip Club",
+    "Seasons and Reef Hotel",
+    "convenience stores"
+   ],
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "alcohol_box_1": {
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "antique_1": {
+   "loot": [
+    "Art Gallery"
+   ]
+  },
+  "baseball_card_1": {
+   "loot": [
+    "trash cans outdoors"
+   ]
+  },
+  "blade_1": {
+   "buy": [
+    "Gun Shops"
+   ],
+   "loot": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ]
+  },
+  "blade_4": {
+   "loot": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ]
+  },
+  "blade_5": {
+   "loot": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ]
+  },
+  "burner_1": {
+   "buy": [
+    "Equipment Stores"
+   ]
+  },
+  "burner_3": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "car_device_1": {
+   "loot": [
+    "Gas Station",
+    "cottages",
+    "Noble's Mansion"
+   ]
+  },
+  "car_device_2": {
+   "loot": [
+    "Gas Station",
+    "cottages",
+    "Noble's Mansion"
+   ]
+  },
+  "car_device_3": {
+   "loot": [
+    "Gas Station",
+    "cottages",
+    "Noble's Mansion"
+   ]
+  },
+  "car_device_5": {
+   "loot": [
+    "Gas Station",
+    "cottages",
+    "Noble's Mansion"
+   ]
+  },
+  "car_parts_1": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "car_parts_2": {
+   "buy": [
+    "Gas Station"
+   ]
+  },
+  "car_parts_4": {
+   "buy": [
+    "Gas Station"
+   ]
+  },
+  "car_parts_5": {
+   "loot": [
+    "Gas Station"
+   ]
+  },
+  "car_parts_6": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "car_parts_8": {
+   "loot": [
+    "Gas Station"
+   ]
+  },
+  "car_spare_parts_1": {
+   "loot": [
+    "Gas Station",
+    "cottages",
+    "Noble's Mansion"
+   ]
+  },
+  "car_trinket_1": {
+   "loot": [
+    "Gas Station",
+    "cottages",
+    "Noble's Mansion"
+   ]
+  },
+  "car_trinket_3": {
+   "loot": [
+    "Gas Station",
+    "cottages",
+    "Noble's Mansion"
+   ]
+  },
+  "car_trinket_4": {
+   "loot": [
+    "Gas Station",
+    "cottages",
+    "Noble's Mansion"
+   ]
+  },
+  "car_trinket_5": {
+   "loot": [
+    "Gas Station",
+    "cottages",
+    "Noble's Mansion"
+   ]
+  },
+  "cigar_2": {
+   "loot": [
+    "cafés",
+    "Gas Station",
+    "Grand Hotel",
+    "Seasons and Reef Hotel",
+    "Strip Club",
+    "convenience stores"
+   ]
+  },
+  "comics_3": {
+   "loot": [
+    "cottages",
+    "Noble's Mansion",
+    "trash cans outdoors"
+   ]
+  },
+  "comics_5": {
+   "loot": [
+    "trash cans outdoors"
+   ]
+  },
+  "condoms_1": {
+   "buy": [
+    "Pharmacies",
+    "Gas Station",
+    "convenience stores"
+   ]
+  },
+  "condoms_3": {
+   "loot": [
+    "Pharmacies"
+   ]
+  },
+  "condoms_5": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "console_1": {
+   "buy": [
+    "Electronics Stores"
+   ],
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "console_3": {
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "earrings_2": {
+   "loot": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ]
+  },
+  "earrings_3": {
+   "buy": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ],
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "earrings_4": {
+   "buy": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ],
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "electronics_box_1": {
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "equip_carbine_1": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "equip_carbine_2": {
+   "buy": [
+    "Equipment Stores"
+   ],
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "equip_carbine_3": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "equip_carbine_4": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "equipment_1": {
+   "buy": [
+    "Equipment Stores"
+   ]
+  },
+  "equipment_10": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "equipment_11": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "equipment_2": {
+   "buy": [
+    "Equipment Stores"
+   ],
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "equipment_4": {
+   "buy": [
+    "Equipment Stores"
+   ]
+  },
+  "equipment_7": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "gun_grease_1": {
+   "buy": [
+    "Gun Shops"
+   ],
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "gun_grease_2": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "gun_grease_3": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "gunpowder_1": {
+   "buy": [
+    "Gun Shops"
+   ],
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "gunpowder_2": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "gunpowder_3": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "headphones_1": {
+   "buy": [
+    "Electronics Stores"
+   ],
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "headphones_2": {
+   "buy": [
+    "Electronics Stores"
+   ],
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "headphones_3": {
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "headphones_5": {
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "jewelry_pouch_1": {
+   "loot": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ]
+  },
+  "journal_5": {
+   "loot": [
+    "cottages",
+    "Noble's Mansion",
+    "trash cans outdoors"
+   ]
+  },
+  "laptop_1": {
+   "buy": [
+    "Electronics Stores"
+   ]
+  },
+  "laptop_3": {
+   "buy": [
+    "Electronics Stores"
+   ]
+  },
+  "laptop_4": {
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "lighter_1": {
+   "buy": [
+    "Equipment Stores"
+   ]
+  },
+  "lighter_3": {
+   "loot": [
+    "Seasons and Reef Hotel"
+   ]
+  },
+  "lighter_5": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "necklace_1": {
+   "buy": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ],
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "necklace_4": {
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "necklace_5": {
+   "buy": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ],
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "necklace_6": {
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "perfume_4": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "perfume_5": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "pharma_pack_1": {
+   "loot": [
+    "Pharmacies"
+   ]
+  },
+  "pharma_tools_1": {
+   "buy": [
+    "Pharmacies"
+   ]
+  },
+  "pharma_tools_3": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "pharma_tools_5": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "pharma_tools_6": {
+   "loot": [
+    "random in safes"
+   ]
+  },
+  "phone_1": {
+   "buy": [
+    "Electronics Stores"
+   ],
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "phone_2": {
+   "buy": [
+    "Electronics Stores"
+   ],
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "phone_5": {
+   "loot": [
+    "Electronics Stores"
+   ]
+  },
+  "poker_cards_2": {
+   "loot": [
+    "Strip Club",
+    "trash cans outdoors"
+   ]
+  },
+  "poker_cards_5": {
+   "loot": [
+    "trash cans outdoors"
+   ]
+  },
+  "ring_1": {
+   "buy": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ],
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "ring_5": {
+   "loot": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ]
+  },
+  "ring_6": {
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "toy_3": {
+   "loot": [
+    "trash cans outdoors"
+   ]
+  },
+  "toy_5": {
+   "loot": [
+    "trash cans outdoors"
+   ]
+  },
+  "vial_1": {
+   "buy": [
+    "Pharmacies"
+   ],
+   "loot": [
+    "Pharmacies"
+   ]
+  },
+  "vial_2": {
+   "loot": [
+    "Pharmacies"
+   ]
+  },
+  "vial_3": {
+   "buy": [
+    "Pharmacies"
+   ],
+   "loot": [
+    "Pharmacies"
+   ]
+  },
+  "vial_5": {
+   "loot": [
+    "Pharmacies"
+   ]
+  },
+  "vial_7": {
+   "loot": [
+    "Pharmacies"
+   ]
+  },
+  "watch_1": {
+   "buy": [
+    "Jewelry Stores",
+    "Grand Hotel"
+   ],
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "watch_5": {
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "watch_6": {
+   "loot": [
+    "Grand Hotel"
+   ]
+  },
+  "weapon_cleaning_1": {
+   "buy": [
+    "Gun Shops"
+   ],
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "weapon_cleaning_2": {
+   "loot": [
+    "Gun Shops",
+    "Equipment Stores"
+   ]
+  },
+  "weapon_trinket_1": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "weapon_trinket_2": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "weapon_trinket_3": {
+   "loot": [
+    "Gun Shops",
+    "Equipment Stores"
+   ]
+  },
+  "weapon_trinket_4": {
+   "loot": [
+    "Equipment Stores"
+   ]
+  },
+  "weaponparts_box_1": {
+   "loot": [
+    "Gun Shops",
+    "Police Station"
+   ]
+  }
+ },
+ "icons": {
+  "Gas Station": "GasStation",
+  "cafés": "Cafe",
+  "Equipment Stores": "AmmunitionShop",
+  "Gun Shops": "GunShop",
+  "Jewelry Stores": "Jewelery",
+  "Pharmacies": "Pharmacy",
+  "Electronics Stores": "Electronics",
+  "convenience stores": "Market",
+  "Grand Hotel": "Hotel",
+  "Seasons and Reef Hotel": "HotelMini",
+  "Seasons Hotel": "HotelMini",
+  "Reef Hotel": "HotelMini",
+  "Strip Club": "StripClub",
+  "cottages": "Cottage",
+  "Noble's Mansion": "House",
+  "Police Station": "Police",
+  "Art Gallery": "Museum",
+  "random in safes": "Safe"
+ }
+}
