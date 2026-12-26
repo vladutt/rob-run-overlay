@@ -3,15 +3,29 @@ title Rob Run Overlay
 cd /d "%~dp0"
 if not exist overlay.py goto notextracted
 if not exist data\catalog.json goto notextracted
-if exist python\pythonw.exe (
-  start "" python\pythonw.exe overlay.py
-  exit /b
-)
+
+set "RR_DIR=%~dp0"
+set "RR_PYTHON="
+if exist python\pythonw.exe set "RR_PYTHON=%~dp0python\pythonw.exe"
+if defined RR_PYTHON goto start
+
 python -c "import sys; sys.exit(sys.version_info < (3, 11))" >nul 2>nul
 if errorlevel 1 goto nopython
+python -c "import numpy, cv2, PIL" >nul 2>nul
+if not errorlevel 1 goto found
+echo First start: installing the libraries this program needs. This can take a minute.
+echo.
+python -m pip install --disable-pip-version-check -r requirements.txt
+if errorlevel 1 goto nolibraries
 python -c "import numpy, cv2, PIL"
 if errorlevel 1 goto nolibraries
-start "" pythonw overlay.py
+:found
+for /f "delims=" %%p in ('python -c "import sys, pathlib; print(pathlib.Path(sys.executable).with_name('pythonw.exe'))"') do set "RR_PYTHON=%%p"
+
+:start
+rem A shortcut with the icon, for the next time. It works on this computer only.
+if not exist "Rob Run Overlay.lnk" powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (New-Object -ComObject WScript.Shell).CreateShortcut($env:RR_DIR + 'Rob Run Overlay.lnk'); $s.TargetPath = $env:RR_PYTHON; $s.Arguments = 'overlay.py'; $s.WorkingDirectory = $env:RR_DIR; $s.IconLocation = $env:RR_DIR + 'data\app.ico'; $s.Save()" >nul 2>nul
+start "" "%RR_PYTHON%" overlay.py
 exit /b
 
 :notextracted
@@ -23,8 +37,7 @@ echo and tick "Add python.exe to PATH" in the installer. Then start this file ag
 goto end
 :nolibraries
 echo.
-echo The libraries are missing or do not load (see above). Run this in the folder "%~dp0":
-echo   python -m pip install -r requirements.txt
+echo The libraries could not be installed or do not load (see above).
 :end
 echo.
 pause

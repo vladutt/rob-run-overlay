@@ -3,6 +3,18 @@
 A Windows companion for **ROB RUN**. It marks the items in your inventory that belong to a collection, tells you where to
 get the rest, and keeps the numbers you need in one panel.
 
+## Start here
+
+1. Install [Python 3.12](https://www.python.org/downloads/) (64-bit) and tick **"Add python.exe to PATH"** in the installer.
+2. [**Download the ZIP**](https://github.com/vladutt/rob-run-overlay/archive/refs/heads/main.zip) and extract all of it to a folder.
+3. Double-click **`Start overlay.bat`**. This is the file that starts the program.
+
+The first start installs the libraries it needs, which can take a minute. It also makes a **Rob Run Overlay** shortcut with an
+icon in the same folder: use that from then on, or copy it to your desktop. If something is missing, the window tells you what.
+
+You need Windows 10 or 11. Windows may warn about a file from the internet: the program is open source, so you can read what it
+does before you choose to run it.
+
 ![Stars on collection items](docs/overlay.png)
 
 ## What it does
@@ -32,24 +44,10 @@ get the rest, and keeps the numbers you need in one panel.
 | --- | --- |
 | ![Plant timers](docs/plants.png) | ![Decoders per building](docs/decoders.png) |
 
-## Install
-
-You need Windows 10 or 11 and [Python 3.12](https://www.python.org/downloads/) (64-bit, with "Add python.exe to PATH"
-ticked in the installer).
-
-1. Download this project and extract all of it to a folder.
-2. Open a terminal in that folder and install the libraries:
-
-   ```powershell
-   python -m pip install -r requirements.txt
-   ```
-
-3. Double-click `Start overlay.bat`. If something is missing, it tells you what.
-
 ## Use
 
 1. Set the game to **Borderless** or **Windowed**.
-2. Start the overlay. A short tutorial opens the first time; the **?** button shows it again.
+2. Start the overlay (`Start overlay.bat` or the shortcut). A short tutorial opens the first time; the **?** button shows it again.
 3. Minimize the panel and play. Closing the panel stops the overlay.
 
 The panel opens in a Microsoft Edge window, or in your default browser if Edge is missing. If something goes wrong, the
